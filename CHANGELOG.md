@@ -15,3 +15,7 @@ the notes of the version's GitHub Release.
 - First version of the Ochsner integration, created from the Gladys JavaScript template.
 
 [Unreleased]: https://github.com/gboulvin/gladys-ochsner/commits/main
+
+### Changed
+
+- Real catalog descriptions in English, French, German and Spanish.
