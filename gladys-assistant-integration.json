@@ -3,10 +3,10 @@
   "type": "device",
   "name": "Ochsner",
   "description": {
-    "en": "PAC Ochsner",
-    "fr": "Intégration Ochsner pour Gladys Assistant.",
-    "de": "Ochsner-Integration für Gladys Assistant.",
-    "es": "Integración de Ochsner para Gladys Assistant."
+    "en": "Monitor and control your Ochsner heat pump (PAC) from Gladys.",
+    "fr": "Surveillez et pilotez votre pompe à chaleur (PAC) Ochsner depuis Gladys.",
+    "de": "Überwachen und steuern Sie Ihre Ochsner-Wärmepumpe direkt in Gladys.",
+    "es": "Supervise y controle su bomba de calor Ochsner desde Gladys."
   },
   "version": "1.0.0",
   "docker_image": "ghcr.io/gboulvin/gladys-ochsner:1.0.0",
